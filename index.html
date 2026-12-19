@@ -1,64 +1,128 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Portfólio - Matheus Lena</title>
-  <link rel="stylesheet" href="css/index.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Matheus Lena | Desenvolvedor</title>
+  <meta name="description" content="Portfólio de Matheus Lena: desenvolvedor e estudante de Ciência da Computação em Campinas, SP.">
+  <meta name="theme-color" content="#0a0b14">
+  <link rel="icon" type="image/png" href="assets/icons/letter-m.png">
+  <link rel="stylesheet" href="css/style.css">
   <script defer src="js/script.js"></script>
-  <link rel="icon" type="image/png" href="assets/icons/letter-m.png" />
-
 </head>
 <body>
 
-<header>
-  <div><strong>Matheus Lena - Portfólio</strong></div>
-  <nav>
-    <a href="index.html">Início</a>
-    <a href="sobre.html">Sobre</a>
-    <a href="projetos.html">Projetos</a>
+<header class="topbar">
+  <a class="logo" href="#inicio">ML<span>.</span></a>
+  <nav aria-label="Principal">
+    <a href="#sobre">Sobre</a>
+    <a href="#habilidades">Habilidades</a>
+    <a href="#projetos">Projetos</a>
+    <a href="#contato">Contato</a>
   </nav>
 </header>
 
-<section id="sobre">
-  <h1>Seja bem-vindo(a)!</h1>
-  <p>Este é meu portfólio pessoal onde compartilho meus projetos e habilidades.</p>
-  <p>Sinta-se á vontade para explorar meus projetos e me conhecer melhor caso seja do seu interesse!</p>
-</section>
+<main>
+  <section id="inicio" class="hero">
+    <div>
+      <p class="eyebrow">Olá, eu sou</p>
+      <h1>Matheus <span class="grad">Lena</span></h1>
+      <p class="role">Desenvolvedor &middot; <span id="typed">Full stack em construção</span></p>
+      <p class="lead">Estudante de Ciência da Computação em Campinas, SP. Crio sistemas web e mobile para resolver problemas reais do dia a dia.</p>
+      <div class="actions">
+        <a class="btn primary" href="#projetos">Ver projetos</a>
+        <a class="btn" href="https://github.com/matheusslena" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a class="btn" href="https://www.linkedin.com/in/matheus-lena-b24045266" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </div>
+    </div>
+    <div class="avatar"><img src="assets/images/selfie.jpg" alt="Foto de Matheus Lena" width="900" height="1200"></div>
+  </section>
 
-<section id="projetos">
-  <h2>Meus projetos em destaque</h2>
+  <section id="sobre" class="reveal">
+    <h2><small>01</small> Sobre mim</h2>
+    <div class="about">
+      <p>Sou técnico em Desenvolvimento de Sistemas pelo Senai e estudante de Ciência da Computação. Hoje trabalho como auxiliar de agendamento e monitoramento na Cooperlink e uso o que vejo na rotina como matéria-prima: construo ferramentas que organizam agendamentos, estoque e tarefas.</p>
+      <p>Meu objetivo é atuar como desenvolvedor full stack, em uma equipe que valorize aprendizado contínuo, boas práticas e colaboração.</p>
+    </div>
+    <ol class="timeline">
+      <li><strong>Auxiliar de Agendamento e Monitoramento</strong><span>Cooperlink &middot; atual</span></li>
+      <li><strong>Ciência da Computação</strong><span>Anhanguera &middot; em andamento</span></li>
+      <li><strong>Técnico em Desenvolvimento de Sistemas</strong><span>Senai &middot; concluído</span></li>
+    </ol>
+  </section>
 
-  <div class="project-card">
-    <h3>Projeto 1: Site Portfólio</h3>
-    <p>Meu site pessoal para apresentar projetos e contatos.</p>
-    <a href="https://github.com/matheusslena/portfolio" target="_blank" rel="noopener noreferrer">Ver no GitHub</a>
-  </div>
+  <section id="habilidades" class="reveal">
+    <h2><small>02</small> Habilidades</h2>
+    <div class="skills">
+      <article class="card">
+        <h3>Linguagens</h3>
+        <ul class="tags"><li>JavaScript</li><li>TypeScript</li><li>Python</li><li>Java</li><li>C#</li><li>C</li></ul>
+      </article>
+      <article class="card">
+        <h3>Frameworks</h3>
+        <ul class="tags"><li>Node.js</li><li>Express</li><li>Django</li><li>React</li><li>React Native</li><li>JavaFX</li></ul>
+      </article>
+      <article class="card">
+        <h3>Dados e ferramentas</h3>
+        <ul class="tags"><li>MySQL</li><li>Firebase</li><li>Git/GitHub</li><li>APIs REST</li><li>HTML</li><li>CSS</li></ul>
+      </article>
+    </div>
+  </section>
 
-  <div class="project-card">
-    <h3>Projeto 2: Yourself App - Front</h3>
-    <p>Aplicação para ajudar pessoas a realizar tarefas e estudos, utilizando o método pomodoro.</p>
-    <a href="https://github.com/matheusslena/yourself-front.git" target="_blank" rel="noopener noreferrer">Ver no GitHub</a>
-  </div>
-  <div class="projeto-link">
-    <a href="projetos.html">Confira todos os meus projetos aqui!</a>
-  </div>
-  
-</section>
+  <section id="projetos" class="reveal">
+    <h2><small>03</small> Projetos</h2>
+    <div class="projects">
+      <article class="card project featured">
+        <span class="badge">Destaque &middot; sistema interno</span>
+        <h3>MAC: Monitoramento e Agendamento</h3>
+        <p>Sistema criado para uso interno, focado em controlar estoque de equipamentos, agendamentos e serviços em um só lugar.</p>
+        <ul class="tags"><li>Node.js</li><li>Express</li><li>MySQL</li><li>JavaScript</li><li>Apps Script</li></ul>
+        <span class="private">Código privado</span>
+      </article>
 
-<section id="contato">
-  <h2>Contato</h2>
-  <p>Fique à vontade para me chamar!</p>
-  <div class="contact-links">
-    <a href="mailto:matheuslena06@gmail.com">Email</a>
-    <a href="https://www.linkedin.com/in/matheus-lena-b24045266" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-    <a href="https://github.com/matheusslena" target="_blank" rel="noopener noreferrer">GitHub</a>
-  </div>
-</section>
+      <article class="card project">
+        <span class="badge">Projeto próprio</span>
+        <h3>Painel de Hoje</h3>
+        <p>Agenda com visual HUD: as tarefas aparecem como neurônios ligados a um núcleo, com cartões arrastáveis, rotinas recorrentes e textos criptografados.</p>
+        <ul class="tags"><li>Python</li><li>Django</li><li>JavaScript</li></ul>
+        <span class="private">Código privado</span>
+      </article>
 
-<footer>
-  Feito com ❤️ por Matheus Lena
-</footer>
+      <article class="card project">
+        <span class="badge">Em equipe</span>
+        <h3>Yourself App</h3>
+        <p>Aplicativo mobile para organizar tarefas e estudos com o método pomodoro, com API própria e autenticação.</p>
+        <ul class="tags"><li>React Native</li><li>TypeScript</li><li>Node.js</li><li>Firebase</li></ul>
+        <div class="links">
+          <a href="https://github.com/matheusslena/yourself-front" target="_blank" rel="noopener noreferrer">Front-end ↗</a>
+          <a href="https://github.com/matheusslena/yourself-back" target="_blank" rel="noopener noreferrer">Back-end ↗</a>
+        </div>
+      </article>
+
+      <article class="card project">
+        <span class="badge">Este site</span>
+        <h3>Portfólio</h3>
+        <p>Página responsiva feita com HTML, CSS e JavaScript puros, sem bibliotecas.</p>
+        <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+        <div class="links">
+          <a href="https://github.com/matheusslena/portfolio" target="_blank" rel="noopener noreferrer">Ver no GitHub ↗</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="contato" class="reveal contact">
+    <h2><small>04</small> Contato</h2>
+    <p>Tem uma vaga, um projeto ou quer trocar uma ideia? Me chame.</p>
+    <div class="actions">
+      <a class="btn primary" href="mailto:matheuslena06@gmail.com">Enviar e-mail</a>
+      <a class="btn" href="https://www.linkedin.com/in/matheus-lena-b24045266" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <a class="btn" href="https://github.com/matheusslena" target="_blank" rel="noopener noreferrer">GitHub</a>
+    </div>
+  </section>
+</main>
+
+<footer>&copy; <span id="year">2026</span> Matheus Lena</footer>
 
 </body>
 </html>
